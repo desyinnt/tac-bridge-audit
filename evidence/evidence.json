@@ -1,0 +1,701 @@
+{
+ "beneficiary_tac": {
+  "balance_now": 1784519335.8173647,
+  "oft_send": 2320007203.422427,
+  "ton_bridge": 161000534.0
+ },
+ "beneficiary_transactions": [
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 1000062.0,
+   "time": "2026-12-21T04:12:34",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0x98815c4ac6f1672e6ca3649108c7d63d75a148633782f0b83128d6f7d3733774"
+  },
+  {
+   "method": "borrow",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-21T02:21:03",
+   "to": "0x918B9F2E4B44E20c6423105BB6cCEB71473aD35c",
+   "tx": "0xad88f7334e479e49959c25e34c3be631633767d3f7762665a32c1165fe40ff21"
+  },
+  {
+   "method": "supplyCollateral",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-21T02:20:52",
+   "to": "0x918B9F2E4B44E20c6423105BB6cCEB71473aD35c",
+   "tx": "0x0599c31ee233932c3423d87a71682635a702016167ebc23dbc16664af03e9a95"
+  },
+  {
+   "method": "approve",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-21T02:17:41",
+   "to": "0x0a72ED3C34352Ab2dd912b30f2252638C873D6f0",
+   "tx": "0x87d148a7578f8752be0c2cd5cd877c1a0705844cdd29adab7334d51dedd035ac"
+  },
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 30000062.0,
+   "time": "2026-12-21T01:46:44",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0x8d886c4f45d2862884d79a8a4f98dcb7e5c530b1843d52e62424e4e4d9b4bc5f"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 1000000368.1589582,
+   "time": "2026-12-21T01:33:35",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x604ede7dc6521fc82185527e9319061937dd78b0b03ef52ad847427bc33616d4"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 500000365.77731127,
+   "time": "2026-12-21T01:29:27",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x04b8aa07735217b4d5ebe10779acca7d676fb72fc7c99b505ed2376bb157a6e9"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 500000365.77731127,
+   "time": "2026-12-21T01:26:33",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0xf72ba08d165cd658540fc1059d8ad995f4b6ee908f3e3ab37cd19a3a948e5601"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 200000365.77731124,
+   "time": "2026-12-21T01:23:27",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x4fbdc8211a1eaedb80185e1ebf6b1140276cc7aac297d294753c329ce87a50e0"
+  },
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 30000062.0,
+   "time": "2026-12-21T01:20:58",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0xa97c5d8f7475778ee01b7124c0d01282dafc812b5be949f07f2f575caed1334f"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 50000330.12033141,
+   "time": "2026-12-21T01:17:50",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x3e1ec7fdfd2f79af92852a12e50d3b7a105e5b92eb27dd6862d3a8c7e2122263"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 20000330.120331403,
+   "time": "2026-12-21T01:11:14",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0xfc9ffbbad98d8b5ecd2688fb19e2054e007117564ee2725a86b2f557652019af"
+  },
+  {
+   "method": "send",
+   "status": "error",
+   "tac": 50000429.156430826,
+   "time": "2026-12-21T01:05:28",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x8c993ae0ad2b9192b6ec38c72452029623c6df24f655668e4b38c4f0895c82ab"
+  },
+  {
+   "method": "send",
+   "status": "error",
+   "tac": 429.15643082278433,
+   "time": "2026-12-21T01:05:14",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x25e95ba5d6f22783bb07bdec8b4cc0a1fe6c1fd3d294ac89f8ed795e60472c5a"
+  },
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 100000062.0,
+   "time": "2026-12-21T00:44:46",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0xabcfb72de8b27a83ca996fdc381437fe6b25dd76ee272ae4577e4a791f6d9337"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 50000295.84559507,
+   "time": "2026-12-21T00:38:22",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x70aa985be4a2c6e7f3e1379d49552a22fa0f1e8d775ad9b82d1a06e39ca73084"
+  },
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 162.0,
+   "time": "2026-12-21T00:34:59",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0x169818dabe4b0d718eb5c0c354c47e48e2988285c707da0ef626b3ebeab5a027"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 1295.8455950713337,
+   "time": "2026-12-21T00:33:21",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0x08c3e63967a4421649b7989ad1f11a9d5acbc7d30302b7f950521db1c341cb4b"
+  },
+  {
+   "method": "send",
+   "status": "error",
+   "tac": 295.8455950713337,
+   "time": "2026-12-21T00:33:05",
+   "to": "0x3B56716bDE6Ec5E960D9b294cfc8F0527452B967",
+   "tx": "0xbf53b747296b696211eac35d3550139caffc21635c200ef18ceaa2f88489f21b"
+  },
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 62.0,
+   "time": "2026-12-21T00:15:00",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0xc5cc15a4a223c04e3029d44a2bf4d8f252eaced02817d528858e9fec17f6377b"
+  },
+  {
+   "method": "approve",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-21T00:14:58",
+   "to": "0xAF988C3f7CB2AceAbB15f96b19388a259b6C438f",
+   "tx": "0x49da1121198fb458a2a78742f1755237ce91a7163f697fbfccfa625a274d71fb"
+  },
+  {
+   "method": "redeem",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-21T00:12:14",
+   "to": "0x8F1DA931679dc2Ac59811ACe6A401c5C935A60DC",
+   "tx": "0xf90aedb0ff96a0f5e2ef88570df3757e81dc4692f6e1ba1f67bd9a4c94c9703c"
+  },
+  {
+   "method": "redeem",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-21T00:11:47",
+   "to": "0x8F1DA931679dc2Ac59811ACe6A401c5C935A60DC",
+   "tx": "0x5dd1eec99486a063126a358e4347eff3abd095fa99c7eefa6356d82321ea2668"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 1744.3240769543222,
+   "time": "2026-12-20T23:35:17",
+   "to": "0x61D66bC21fED820938021B06e9b2291f3FB91945",
+   "tx": "0xf9b920364f4d880dd1f000fab763c86ce57f7983ad06cc683a38a7bc48ac5bd4"
+  },
+  {
+   "method": "send",
+   "status": "ok",
+   "tac": 1741.6756059867243,
+   "time": "2026-12-20T23:21:08",
+   "to": "0x7048c9e4aBD0cf0219E95a17A8C6908dfC4f0Ee4",
+   "tx": "0xb1f19a0ddda5d949449d1b318c831505d0ef921a54679452b75fbe3d8c1203ea"
+  },
+  {
+   "method": "sendMessage",
+   "status": "ok",
+   "tac": 62.0,
+   "time": "2026-12-20T22:58:02",
+   "to": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+   "tx": "0x74fbbdad193622ba8246728baf8fa31c624b90f9eaed4585ffcc3ebb58cd8d30"
+  },
+  {
+   "method": "approve",
+   "status": "ok",
+   "tac": 0.0,
+   "time": "2026-12-20T22:57:58",
+   "to": "0xAF988C3f7CB2AceAbB15f96b19388a259b6C438f",
+   "tx": "0x7088ffc6f348a906f07c0edf4fd1ce3ce06c9afe9eb3cc317917759cc8383726"
+  }
+ ],
+ "checked": "2026-12-22 16:50:51",
+ "messages": [
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [],
+   "time": "2026-12-20T18:41:24",
+   "ton_caller": [
+    "EQDLNWOX8jITQnn0RocV9GR98CpIOamJVadUzJRzizLnoZ13"
+   ],
+   "tx": "0x7563858f4962b3d8104440a9437d330698eeceb67138560fd09bcfa38e9382db"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 0.01,
+     "from": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+     "minted": false,
+     "token": "WETH"
+    }
+   ],
+   "time": "2026-12-20T22:46:31",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0xd9bf778de71194312f725cecd627d1ba1849a6b4abf7df0a4b28cae8ba12847c"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 107.19854237314644,
+     "from": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+     "minted": false,
+     "token": "WETH"
+    }
+   ],
+   "time": "2026-12-20T22:51:33",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0x8aad4b03db4a1b7c3dd5beea31ffb24f0fee786bb8f7f0d3d31e50fa2f7a3a00"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 5.55426874,
+     "from": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+     "minted": false,
+     "token": "cbBTC"
+    }
+   ],
+   "time": "2026-12-20T22:51:33",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0x8c5f9f562371788794114de69e28742a0b81c648d8c4d9f96cd1a617292bb316"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 439047.681779,
+     "from": "0x0000000000000000000000000000000000000000",
+     "minted": true,
+     "token": "USD\u20ae"
+    }
+   ],
+   "time": "2026-12-20T22:56:46",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0xbf083a8a83c8da26c4a76c9a79e480efe30014a1073be5404eec472912674b1f"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 156246.11364878292,
+     "from": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+     "minted": false,
+     "token": "MRE7YIELD"
+    }
+   ],
+   "time": "2026-12-20T23:54:20",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0x369ac667ecefba199a24536246f10448cf4a9471f16bd4fa08304202be7ee307"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 130129.42711196595,
+     "from": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+     "minted": false,
+     "token": "Re7USDTv2"
+    }
+   ],
+   "time": "2026-12-20T23:54:20",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0xe9546988b05761e482c7e592accdce9d5bab842b874d593ed918816bd4b7f34b"
+  },
+  {
+   "relayer": "0x455d18882b5227F153D2802fE401D6C00Aa5a5B8",
+   "released_to_beneficiary": [
+    {
+     "amount": 4265519077.3951945,
+     "from": "0x9fee01e948353E0897968A3ea955815aaA49f58d",
+     "minted": false,
+     "token": "TAC (native)"
+    }
+   ],
+   "time": "2026-12-21T00:31:09",
+   "ton_caller": [
+    "EQCEE2ZYEEiTBda_maQNfGLgPFBBopGfqNGz-auFWtaNz7PJ"
+   ],
+   "tx": "0x6dda86b2e91295b697ac7beac4dc2e3f00e789c20cbb4bdcdaf7407cb7e3e7c2"
+  }
+ ],
+ "votes": [
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x4c986d3b444e3b56953aae14ed5ccd5c6a6d63a31504646af96c8ee16103bbf4",
+   "time": "2026-12-21T00:31:04",
+   "tx": "0xeb56cd5ad635db59c8814dc8f20d2e3166bb87bc9e5fbed394db176aa8d1a71d",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x21106df29b993a01052143b45b83817a13ddcdbee927cc27095984bd97e6e67b",
+   "time": "2026-12-20T23:54:29",
+   "tx": "0xc98e0501dba4ced9ea578a1bbcf95b8213519d9a79003d4ae5df0b4b2dfc7435",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x78304fbaed29198bd998e02985a4f26bbc6a0d9e9dcc9dd19099e86ba6ea7b0d",
+   "time": "2026-12-20T23:54:15",
+   "tx": "0x03110228815112dc8fd7a99fbbf0e8a49558e4b64f170d8a894582c86c6879b9",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x273ceeb21b74a51ff11c49230d757fbc20767478c94c276546aa8796248ed73c",
+   "time": "2026-12-20T22:56:43",
+   "tx": "0xbe1c4ef44c38a971e43cbc4baa772572d8dd0e4f4f96ddbf6a637930edc365ce",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0xaffd810e99d63ca370925a322012c70c26e8d1e7918ab20106a0858e9afd2cdc",
+   "time": "2026-12-20T22:51:30",
+   "tx": "0xec63321c6c3bbde56eb0303e4f3a86dab4e6bac5e0c62b5e4f4d1a0fd8f4d90c",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x53aac59c80789146d4bf529a43574282d787416a3e719b2e40c7c2a6863a4fe4",
+   "time": "2026-12-20T22:46:26",
+   "tx": "0x6f7bab4d1a1f8ca865a9334b0892267c9394d19292dca3561bb6693454361f87",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x0e2b173f439638a33a0287e7b32da99742ce184facf0ebb180804eac52802be3",
+   "time": "2026-12-20T18:41:19",
+   "tx": "0xf6e0881b6cfa4133d3622b51a87b5af611929deccb0a5f99e4c097b99885aeb9",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0xa53d41e86f854250b95606749a42c9b2227bdbbec57513fa6b826a8056c13a5d",
+   "time": "2026-12-20T02:46:17",
+   "tx": "0x51bf9c7d2ae538fb697d62383b4ded94bc0b77a116855b6e6ee73d0d96e38822",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x3496300fe7a828de7c03ba9540ff1f9c6759ade154d2edb5d01e9561ea30f9f3",
+   "time": "2026-12-19T23:31:33",
+   "tx": "0xe9ace6ff040bbb53918cb8888fc503f7db185534090196c156e624ccf103eeb0",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x9f20780f73044e19d7c9167c8a1844cc5e5d0f5c522577a0cd2352de9b5f3ad7",
+   "time": "2026-12-19T23:29:31",
+   "tx": "0xa68f99489889392d781f6fe883dd8c15a3c28690ed3350f88803d08e09b5b081",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x3997e00c028538d9043fc369362e73c9d92a8006962be95d2855c89dc8517063",
+   "time": "2026-12-19T22:22:29",
+   "tx": "0x11b6945c1ae6abcdb12a7b48241b26092abe4c55e504ce31fd5df46597ba64b4",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x3cd04becc3e02a89a2fc2b877326451ee85908849532217fb7f6450dd143de6b",
+   "time": "2026-12-19T22:16:35",
+   "tx": "0x52dfa256aac724be178a84ec38be020f803ffa801d96653e777989349a074a5f",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x86eaf8a3a0728d5480fe8528e33a02363dd8bd0077f16bc047c6672d959e03ff",
+   "time": "2026-12-19T21:00:51",
+   "tx": "0x8f2656fbfc2972d8b28f08fa5dc83871a205edddcaa979008c3de837fe4be15d",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x17e133a7b54f3dc79dbac4fb55156f92599dd4da434257e79a6944ad36097663",
+   "time": "2026-12-19T20:37:28",
+   "tx": "0xeba9c38998bd4e832b3de614f7b3cef76061fd63d5074018ce94df2967e97e77",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x141e7a4ce3a65cd2ffa246be454d839efaf1fe87e80ea3d65decb221c22adc00",
+   "time": "2026-12-19T19:43:26",
+   "tx": "0x5469b0b7f243515ce3d74f3e824309ba65c672229d78a6f6cf74eb2f375273fd",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x5125a46b46157b0938afa57edec51b97c430db2fef8f91b38e6eba8cb80b475c",
+   "time": "2026-12-19T19:34:02",
+   "tx": "0x44baffd81602361ca5fa79d52699631970fd6eb8b9b8404d5047a4c2f0912169",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x92df37f4d0e7dce6c16f6e9f07c00feadf5c89bed3461c9719d7697886d4a179",
+   "time": "2026-12-19T17:11:30",
+   "tx": "0xcbeb97fe78b77015dafa48e16df1b38622ba1a609c9208cbcf3fb1e3388798de",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0xbdef4edd87ae884589fb70623705498c02de4e3e73a508ce8330750b96765c43",
+   "time": "2026-12-19T17:02:48",
+   "tx": "0x96ba235b8b774849143af481c4af819adacf14ad348f38b9e5d22d40ac2d61a3",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x5c21d76e55e737b93d604256a61ad0ed55bd31c0e0caf6e45d3f5652267bc665",
+   "time": "2026-12-19T16:33:55",
+   "tx": "0xa01d5d3510b3043488e15d1b1b5cc164c6e9fff6889f7968d2536b474ab782be",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x8e1d83c7084663abda8f9a4124210f114069ced7504b1012162b80443419dbd1",
+   "time": "2026-12-19T10:43:34",
+   "tx": "0x2a76d4959973b64d5e4ee0d6a2456c374aac5c0539db58ec130e91c5bcf89f3f",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x8a4ca965af646d96e4ceab067696bd5db9de655face713d48b8b568aafc2478b",
+   "time": "2026-12-19T10:37:21",
+   "tx": "0x94c34abb4f8659d991ea965fc8501d9cb8fda502dfc387c113361eadf49d6868",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x20f714c0a9c6d47d137845ed07e86e1bc4e53fa2588265f2a257f2f978042bc8",
+   "time": "2026-12-19T10:30:29",
+   "tx": "0x653dd01c4c5fa3c3c849370ff2330c98a2ff94113993b57666fc6ad50d1ddd7e",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x01c1d07c8c795deec66487c14096d7bea9ca2c6104c707ecac70c1f95e995fc7",
+   "time": "2026-12-19T10:21:37",
+   "tx": "0x0778f730fcc7cca0d6d23ef77d2450326941a4db253ef420047f1a0c923d16a1",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0xcb3664795f7502fe9c5c9ed2341203e71f380aceaa5ee79a7325fb0ac4f62a4d",
+   "time": "2026-12-19T10:10:42",
+   "tx": "0x4bb1d222099f278665c3e1556c8a3cefb99c422688959e96e6166d1a35d0c135",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": true,
+   "root": "0x02d11c42ced56a72abf867deead1a0fd0b73957e442f43650589e75617d732fa",
+   "time": "2026-12-19T10:06:49",
+   "tx": "0xb2706fee840bb73a2e0211ec8cc0fc3dfa7c37ff8bacab4eda6341d178e68e0d",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xbd2e507ecf8d1c10cb2a09c41a0acfec5a899bafc224f2bc72efe48ca03c4e51",
+   "time": "2026-12-19T08:50:04",
+   "tx": "0xc0bbaad4a37c968dcc46704b6f38f1418061393e589b0f013b4bdf37072f2a8b",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xfe4c77a92649776463de5706399ac482df78e90aa6aca95417f6cd62f428653f",
+   "time": "2026-12-19T08:49:00",
+   "tx": "0x07509b6198e4a352f3e31adb6991ad0e0814f530b202fc47b90e403671468a08",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x826433412f6323e9b409a8325d49e423f6cb96c57f591ce9838e18c9205575b0",
+   "time": "2026-12-19T06:25:27",
+   "tx": "0xf0187576e8aa1168d927f0cb4821448e080b118c0422514d61c960cae2fb78ae",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xd670311be2aba3057aa8ffe085a38d4c49aadd2cf53d8ec9ea81b6beecf392d5",
+   "time": "2026-12-19T03:32:15",
+   "tx": "0x897b03693fb63d4ed88de260e6e624218ee1025398c2fdb02dfe01c376a42238",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xb73eb3737cf73decce3dde1a8a255238a2f0da7aaf596db9a518051e47dc3fee",
+   "time": "2026-12-18T21:52:12",
+   "tx": "0xe6354fc678c2b906fbe17760d8022568a3d4ddaea4f2c1ee3d65d9b3013a53ea",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xea6e563d12e7c8e5314c8271cdfef98d0d347988e113340d39a601bebaffa33b",
+   "time": "2026-12-18T21:45:19",
+   "tx": "0x32891bb5a9cf55c049803d14f2618b90c88d0327f2b163924ba7e95b9b77143f",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x3a1c525389be3e42386e8a205a4f19b1cc2aa018945c1bc182946ac777313b10",
+   "time": "2026-12-18T19:05:47",
+   "tx": "0xd51de20f6eb3023bcdb3a518cb6a7ee2881e1fff0b7921f928140141eb23cca9",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x914641a8193a63aadccffb49ab16877de493bb6d008accb9a5ef295aace323ef",
+   "time": "2026-12-18T18:35:43",
+   "tx": "0x276ac4fb5c005cfbabd106e2caf83ebf8aa55500997ca913626b4aca32b18234",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xeb81e8d226f0b5517a9483fdd134fe8db20687aed7be58b8ff926230de915776",
+   "time": "2026-12-18T18:07:28",
+   "tx": "0x6e489e2374711a823698c09a724373ee850656abfac17293db15356f4664c11f",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xd9b795df7739987777267804a0889930a88ecac9a1fa50ca612c7e5bbb85221a",
+   "time": "2026-12-18T18:06:33",
+   "tx": "0xb3b76250cf25c79e2ce5b920dfc72336c3e3ddf0e620dfd132c340ead7406c8b",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x0835f9b593512b43330b30d632041e8c316c3cc300db27abaea509567fc97848",
+   "time": "2026-12-18T16:28:10",
+   "tx": "0xe81de6bc491ee27cb56826c9316b2d4c7ae5fa9589e66f9039ae30e370eeeda3",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x2efe32750061e3bd116ea6f506180c3926e2a45cd3aba62569f55c4277670fa6",
+   "time": "2026-12-18T15:59:07",
+   "tx": "0xc13c9a18e9ac4758250919ef71cde7c32d7f848a852b2bb8d4dbadba15138e88",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x0038d668053a3ba5608787d28460a2cbde43e1060680091970fdcb6d46c781fd",
+   "time": "2026-12-18T15:27:22",
+   "tx": "0x5f3641ee431d55a06391ee2941a1b8146bfc9df61b28e1a12ee83693989f7be0",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xad951c60a29c4f3d28ba7553a717880aee5e25f427a1a7ec2211abe2d7eab98f",
+   "time": "2026-12-18T12:55:49",
+   "tx": "0x0f7b9101c36b88a426610c91228f38511687e9d8988d39f9c2944b45ad9a3b2c",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x07baf1e11ca90339338cc3b5a1aa9909fa7b130f70f59e31cfd2d0c2e1c75617",
+   "time": "2026-12-18T12:45:57",
+   "tx": "0x732d344561887b282d951bc906971a96ea9d4d1b3ba4c3c0ddf6c59e8a8f1522",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xce19eb8d5086a270e8e7fab3df5412913748f97d7cd8df1ca1f0738cfe490b1e",
+   "time": "2026-12-18T12:16:45",
+   "tx": "0x5b47a303153e5a23717c1f65cf72693359bf37ada150361f1f9b0784bd9115f7",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xc35e1c65617bfe7a475014052d780d20f82aabe271be3148f8332d429cfb01a2",
+   "time": "2026-12-17T21:05:43",
+   "tx": "0x5e23fa4a2d309227f0806e9a8439d50cc8924e48eac9486e3b62d49e445230b9",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xd12cc0e67a1c334406f0b14ead911c52c01831d5400c12e117f8e13a29c00df8",
+   "time": "2026-12-17T21:04:49",
+   "tx": "0xb6174b7d2b3c25393aa256a5e4e733bb52af4e823157f881f509ee1430b3f461",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x6e4933ad7c3adb99f296b8729c025aeeffa2ec51c0f877752a80d05db24671da",
+   "time": "2026-12-17T16:13:06",
+   "tx": "0xd6e8c00404b6727216d099a1d0cde6a01fc9386f868419c5e30467a7ac43308e",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x410625ddefc123705adc79291626f3ad976c820313f62e128ea6faeb0c0d9f43",
+   "time": "2026-12-17T15:50:03",
+   "tx": "0xe06f11b289cf42c7ae1790e842c1b91d1f5bbe361b0b167b2e26ea06df56c1e7",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xbe5d731ab49b20b3a2361ef113f79b5a4a1fc6d0dd84e42e2c0211c8a74b547a",
+   "time": "2026-12-17T14:55:08",
+   "tx": "0x2741ca6e9987613ac26dacc191bf800e1ffb81eccb3388f6dda9b490ea51d9d9",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xe967d6b057e05776b294844494c5bd0180bc0514d5f9934150aff1589bc03da2",
+   "time": "2026-12-17T14:44:26",
+   "tx": "0xac9f6bc1258a5947ff7f69894febba43cdd142fa3242ac55ea24e94c229db033",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xab9ad466db362e443aa981fc66d1f2399e3f11868187f5dbc1544cb0d6820813",
+   "time": "2026-12-17T14:12:02",
+   "tx": "0x86a6b6be5690ba32ea9d84368a79213d06e47304562eab354a4e9e1b93e76c8e",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0x6c7845ba6c9e2ce04cc0408572fc5083bfdfdfee068e265a6cc50fbf424baf82",
+   "time": "2026-12-17T14:07:27",
+   "tx": "0x59de91ffecca181106318d262b9d8b6477ff1fbc2abd621678f81380d963c79b",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  },
+  {
+   "consensus_reached_by_this_vote": false,
+   "root": "0xad0918fbac08fcfdde06d473e9e59fdd1bba9b9cebe67cad8dda45ff9a746752",
+   "time": "2026-12-17T14:05:25",
+   "tx": "0xf8e9ea4d807813d5e7c74e906284d55062b1027c5d7d61c090031d21493fc5ca",
+   "voter": "0x8f1B53B1Bf9b24BAa2054Bd2d8C0b7923ABff9df"
+  }
+ ]
+}
